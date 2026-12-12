@@ -78,15 +78,17 @@ Key Findings
 
 Repository Structure
 
+```text
 breast-cancer-prediction/
+│
+├── docs/
+│   ├── project-report.pdf
+│   └── project-presentation.pptx
 │
 ├── breast_cancer_prediction.ipynb
 ├── data.csv
-├── README.md
-│
-└── docs/
-    ├── project-report.pdf
-    └── presentation.pptx
+└── README.md
+```
 
 Installation & Requirements
 
