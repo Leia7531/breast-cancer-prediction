@@ -61,10 +61,11 @@ The models were evaluated using accuracy scores and confusion matrices.
 
 Accuracy Comparison
 
-Model| Accuracy
-Logistic Regression| 97.37%
-Random Forest| 96.49%
-Decision Tree| 94.74%
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 97.37% |
+| Random Forest | 96.49% |
+| Decision Tree | 94.74% |
 
 Logistic Regression achieved the highest accuracy among the three implemented models.
 
