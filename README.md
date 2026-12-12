@@ -1,182 +1,129 @@
-Breast Cancer Prediction
+Breast Cancer Prediction Using Machine Learning
 
+A supervised machine learning project that explores the classification of breast tumors as benign or malignant using the Breast Cancer Wisconsin (Diagnostic) Dataset.
 
-
-A machine learning classification project that explores the use of supervised learning algorithms to distinguish between benign and malignant breast tumors using the Breast Cancer Wisconsin (Diagnostic) dataset.
-
-
+The project implements and compares three classification algorithms to evaluate their predictive performance.
 
 Overview
 
+This project demonstrates a complete machine learning workflow, including data exploration, preprocessing, model training, and evaluation.
 
-
-This project applies data analysis and machine learning techniques to a breast cancer dataset, comparing different classification models to evaluate their ability to identify tumor diagnoses based on numerical features.
-
-
-
-The main objective is to explore the machine learning workflow, from data preparation and exploratory analysis to model training and performance evaluation.
-
-
+The main objective is to investigate how different machine learning algorithms perform on a medical classification dataset and compare their results.
 
 Dataset
 
+Breast Cancer Wisconsin (Diagnostic) Dataset
 
-
-The project uses the Breast Cancer Wisconsin (Diagnostic) Dataset, which contains:
-
-
-
-\- 569 samples.
-
-\- 30 numerical features describing cell nuclei characteristics.
-
-\- A binary diagnosis target:
-
-&#x20; - "M" — Malignant
-
-&#x20; - "B" — Benign
-
-
+- 569 samples
+- 30 numerical features
+- 1 target variable: diagnosis
+- "M" — Malignant
+- "B" — Benign
 
 The dataset was obtained from Kaggle.
 
+Technologies & Libraries
 
-
-Technologies \& Tools
-
-
-
-\- Python — Main programming language
-
-\- Pandas \& NumPy — Data manipulation and numerical operations
-
-\- Matplotlib \& Seaborn — Data visualization
-
-\- Scikit-learn — Data preprocessing, model training, and evaluation
-
-\- Jupyter Notebook — Development and experimentation
-
-
+- Python — Programming language
+- Pandas & NumPy — Data manipulation and numerical operations
+- Matplotlib & Seaborn — Data visualization
+- Scikit-learn — Machine learning and model evaluation
+- Jupyter Notebook — Development environment
 
 Machine Learning Workflow
 
+1. Exploratory Data Analysis (EDA)
 
+- Examined dataset dimensions and data types.
+- Checked for missing values.
+- Analyzed statistical summaries.
+- Explored diagnosis distribution.
+- Visualized class distribution and feature relationships.
 
-1\. Exploratory Data Analysis
+2. Data Preprocessing
 
+- Removed unnecessary columns.
+- Encoded diagnosis labels into numerical values.
+- Split the dataset into training and testing sets (80/20).
+- Applied feature scaling using "StandardScaler".
 
+3. Model Training
 
-\- Inspected dataset dimensions, data types, and statistical summaries.
+Three supervised classification algorithms were implemented:
 
-\- Checked for missing values.
+- Logistic Regression
+- Decision Tree Classifier
+- Random Forest Classifier
 
-\- Analyzed the distribution of diagnosis classes.
+4. Model Evaluation
 
-\- Created visualizations to better understand the dataset.
+The models were evaluated using accuracy scores and confusion matrices.
 
+Accuracy Comparison
 
+Model| Accuracy
+Logistic Regression| 97.37%
+Random Forest| 96.49%
+Decision Tree| 94.74%
 
-2\. Data Preprocessing
+Logistic Regression achieved the highest accuracy among the three implemented models.
 
+Key Findings
 
-
-\- Removed unnecessary columns, including the ID and empty columns.
-
-\- Encoded diagnosis labels into numerical values.
-
-\- Split the dataset into training and testing sets (80/20).
-
-\- Standardized numerical features using "StandardScaler".
-
-
-
-3\. Model Training
-
-
-
-Three supervised machine learning classification algorithms were implemented and compared:
-
-
-
-Algorithm| Description
-
-Logistic Regression| Linear classification model
-
-Decision Tree| Tree-based classification model
-
-Random Forest| Ensemble learning method
-
-
-
-4\. Model Evaluation
-
-
-
-Model performance was examined using:
-
-
-
-\- Accuracy scores.
-
-\- Confusion matrices.
-
-\- Comparative visualizations.
-
-
-
-These evaluation methods helped assess and compare the classification performance of the implemented models.
-
-
+- Logistic Regression achieved the best overall accuracy in the experiment.
+- Random Forest delivered competitive classification performance.
+- Decision Tree achieved a slightly lower accuracy.
+- The comparison demonstrates that simpler algorithms can perform very well on structured datasets.
 
 Repository Structure
 
-
-
 breast-cancer-prediction/
-
-├── breast\_cancer\_prediction.ipynb
-
+│
+├── breast_cancer_prediction.ipynb
 ├── data.csv
+├── README.md
+│
+└── docs/
+    ├── project-report.pdf
+    └── presentation.pptx
 
-├── docs/
+Installation & Requirements
 
-│   ├── project-report.pdf
+Make sure Python is installed, then install the required libraries:
 
-│   └── presentation.pptx
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
-└── README.md
+Getting Started
 
+1. Clone the repository:
 
+git clone https://github.com/Leia7531/breast-cancer-prediction.git
 
-Key Learning Outcomes
+2. Navigate to the project directory:
 
+cd breast-cancer-prediction
 
+3. Launch Jupyter Notebook:
 
-\- Exploratory data analysis and data visualization.
+jupyter notebook
 
-\- Data cleaning and preprocessing.
+4. Open "breast_cancer_prediction.ipynb" and run the analysis.
 
-\- Feature scaling and dataset splitting.
+Learning Outcomes
 
-\- Implementation of supervised machine learning algorithms.
-
-\- Model evaluation and performance comparison.
-
-\- Working with Python's machine learning ecosystem.
-
-
+- Exploratory data analysis and visualization.
+- Data cleaning and preprocessing.
+- Feature scaling and dataset splitting.
+- Supervised machine learning implementation.
+- Model evaluation and performance comparison.
+- Working with Python's machine learning ecosystem.
 
 Disclaimer
 
+This project is intended for educational purposes only. It is not a clinically validated diagnostic system and should not be used as a substitute for professional medical evaluation.
 
+---
 
-This project is intended for educational and research purposes only. It is not a clinically validated diagnostic system and should not be used as a substitute for professional medical evaluation.
-
-
-
-\---
-
-
-
+Developed by: Leia Kanaan
 
 
